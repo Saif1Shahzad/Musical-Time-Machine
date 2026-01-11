@@ -1,6 +1,8 @@
 from bs4 import BeautifulSoup
 import os
 
+import utils.transport
+import utils.session
 def parse_songs_from_html(file_path):
     with open(file_path, "r", encoding="utf-8") as file:
         soup = BeautifulSoup(file, "html.parser")
